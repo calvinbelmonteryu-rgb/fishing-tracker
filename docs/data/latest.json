@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T18:05:06.385Z",
+  "fetchedAt": "2026-12-04T22:28:00.416Z",
   "landings": [
     {
       "name": "Seaforth Sportfishing",
@@ -281,10 +281,10 @@
       "name": "H&M Landing",
       "website": "https://www.hmlanding.com",
       "data": {
-        "date": "2026-11-30",
+        "date": "2026-12-03",
         "entries": [
           {
-            "date": "2026-11-30",
+            "date": "2026-12-03",
             "boat": "Tradition",
             "tripType": "1/2 Day Twilight",
             "anglers": 10,
@@ -292,30 +292,15 @@
               {
                 "species": "Spiny Lobster",
                 "count": 25
-              },
-              {
-                "species": "Rock Crab",
-                "count": 5
               }
             ]
           }
         ],
+        "extraEntries": [],
         "dockTotals": [
-          {
-            "species": "Skipjack Tuna",
-            "count": 86
-          },
           {
             "species": "Spiny Lobster",
             "count": 25
-          },
-          {
-            "species": "Yellowfin Tuna",
-            "count": 18
-          },
-          {
-            "species": "Rock Crab",
-            "count": 5
           }
         ]
       }
@@ -354,123 +339,6 @@
             "count": 18
           }
         ]
-      }
-    },
-    {
-      "name": "H&M Landing",
-      "website": "https://www.hmlanding.com",
-      "data": {
-        "date": "2026-11-29",
-        "entries": [
-          {
-            "date": "2026-11-29",
-            "boat": "Premier",
-            "tripType": "1/2 Day AM",
-            "anglers": 47,
-            "fishCounts": []
-          },
-          {
-            "date": "2026-11-29",
-            "boat": "Premier",
-            "tripType": "1/2 Day PM",
-            "anglers": 32,
-            "fishCounts": [
-              {
-                "species": "Bonito",
-                "count": 17
-              },
-              {
-                "species": "Rockfish",
-                "count": 5
-              },
-              {
-                "species": "Skipjack Tuna",
-                "count": 3
-              },
-              {
-                "species": "Yellowfin Tuna",
-                "count": 2
-              }
-            ]
-          },
-          {
-            "date": "2026-11-29",
-            "boat": "Electra",
-            "tripType": "2 Day",
-            "anglers": 25,
-            "fishCounts": [
-              {
-                "species": "Yellowfin Tuna",
-                "count": 71
-              },
-              {
-                "species": "Bonito",
-                "count": 51
-              },
-              {
-                "species": "Yellowtail",
-                "count": 48
-              },
-              {
-                "species": "Rockfish",
-                "count": 43
-              },
-              {
-                "species": "Skipjack Tuna",
-                "count": 16
-              },
-              {
-                "species": "Dorado",
-                "count": 2
-              },
-              {
-                "species": "White Seabass",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "date": "2026-11-29",
-            "boat": "Producer",
-            "tripType": "Overnight",
-            "anglers": 29,
-            "fishCounts": [
-              {
-                "species": "Yellowfin Tuna",
-                "count": 61
-              },
-              {
-                "species": "Skipjack Tuna",
-                "count": 53
-              },
-              {
-                "species": "Dorado",
-                "count": 1
-              },
-              {
-                "species": "Pilot Fish",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "date": "2026-11-29",
-            "boat": "Tradition",
-            "tripType": "Lobster",
-            "anglers": 10,
-            "fishCounts": [
-              {
-                "species": "Spiny Lobster",
-                "count": 22
-              },
-              {
-                "species": "Rock Crab",
-                "count": 3
-              }
-            ]
-          }
-        ],
-        "dockTotals": null
       }
     }
   ]
