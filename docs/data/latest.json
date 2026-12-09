@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T01:16:36.312Z",
+  "fetchedAt": "2026-12-09T01:49:33.448Z",
   "landings": [
     {
       "name": "Seaforth Sportfishing",
@@ -7,6 +7,22 @@
       "data": {
         "date": "2026-12-08",
         "entries": [
+          {
+            "date": "2026-12-08",
+            "boat": "New Seaforth",
+            "tripType": "1/2 Day PM",
+            "anglers": 11,
+            "fishCounts": [
+              {
+                "species": "Calico Bass",
+                "count": 9
+              },
+              {
+                "species": "Whitefish",
+                "count": 3
+              }
+            ]
+          },
           {
             "date": "2026-12-08",
             "boat": "Sea Watch",
@@ -39,12 +55,12 @@
         "extraEntries": [],
         "dockTotals": [
           {
-            "species": "Whitefish",
-            "count": 11
+            "species": "Calico Bass",
+            "count": 18
           },
           {
-            "species": "Calico Bass",
-            "count": 9
+            "species": "Whitefish",
+            "count": 14
           },
           {
             "species": "Bonito",
