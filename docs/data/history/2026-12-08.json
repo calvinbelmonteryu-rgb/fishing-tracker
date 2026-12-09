@@ -1,0 +1,243 @@
+{
+  "fetchedAt": "2026-12-09T01:16:36.312Z",
+  "landings": [
+    {
+      "name": "Seaforth Sportfishing",
+      "website": "https://www.seaforthlanding.com",
+      "data": {
+        "date": "2026-12-08",
+        "entries": [
+          {
+            "date": "2026-12-08",
+            "boat": "Sea Watch",
+            "tripType": "3/4 Day",
+            "anglers": 15,
+            "fishCounts": [
+              {
+                "species": "Whitefish",
+                "count": 11
+              },
+              {
+                "species": "Calico Bass",
+                "count": 9
+              },
+              {
+                "species": "Bonito",
+                "count": 2
+              },
+              {
+                "species": "Yellowtail",
+                "count": 2
+              },
+              {
+                "species": "Sculpin",
+                "count": 1
+              }
+            ]
+          }
+        ],
+        "extraEntries": [],
+        "dockTotals": [
+          {
+            "species": "Whitefish",
+            "count": 11
+          },
+          {
+            "species": "Calico Bass",
+            "count": 9
+          },
+          {
+            "species": "Bonito",
+            "count": 2
+          },
+          {
+            "species": "Yellowtail",
+            "count": 2
+          },
+          {
+            "species": "Sculpin",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Point Loma Sportfishing",
+      "website": "https://www.pointlomasportfishing.com",
+      "data": {
+        "date": "2026-12-04",
+        "entries": [],
+        "extraEntries": [],
+        "dockTotals": null
+      }
+    },
+    {
+      "name": "H&M Landing",
+      "website": "https://www.hmlanding.com",
+      "data": {
+        "date": "2026-12-07",
+        "entries": [
+          {
+            "date": "2026-12-07",
+            "boat": "Tradition",
+            "tripType": "1/2 Day Twilight",
+            "anglers": 10,
+            "fishCounts": [
+              {
+                "species": "Spiny Lobster",
+                "count": 21
+              },
+              {
+                "species": "Rock Crab",
+                "count": 2
+              }
+            ]
+          }
+        ],
+        "dockTotals": [
+          {
+            "species": "Yellowfin Tuna",
+            "count": 241
+          },
+          {
+            "species": "Skipjack Tuna",
+            "count": 178
+          },
+          {
+            "species": "Yellowtail",
+            "count": 55
+          },
+          {
+            "species": "Spiny Lobster",
+            "count": 21
+          },
+          {
+            "species": "Calico Bass",
+            "count": 20
+          },
+          {
+            "species": "Bonito",
+            "count": 17
+          },
+          {
+            "species": "Whitefish",
+            "count": 8
+          },
+          {
+            "species": "Rock Crab",
+            "count": 2
+          },
+          {
+            "species": "Halibut",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Fisherman's Landing",
+      "website": "https://www.fishermanslanding.com",
+      "data": {
+        "date": "2026-12-08",
+        "entries": [
+          {
+            "date": "2026-12-08",
+            "boat": "Dolphin",
+            "tripType": "3/4 Day",
+            "anglers": 31,
+            "fishCounts": [
+              {
+                "species": "Yellowfin Tuna",
+                "count": 203
+              },
+              {
+                "species": "Skipjack Tuna",
+                "count": 147
+              }
+            ]
+          }
+        ],
+        "extraEntries": [],
+        "dockTotals": [
+          {
+            "species": "Yellowfin Tuna",
+            "count": 203
+          },
+          {
+            "species": "Skipjack Tuna",
+            "count": 147
+          }
+        ]
+      }
+    },
+    {
+      "name": "H&M Landing",
+      "website": "https://www.hmlanding.com",
+      "data": {
+        "date": "2026-12-06",
+        "entries": [
+          {
+            "date": "2026-12-06",
+            "boat": "Premier",
+            "tripType": "1/2 Day AM",
+            "anglers": 25,
+            "fishCounts": []
+          },
+          {
+            "date": "2026-12-06",
+            "boat": "Tradition",
+            "tripType": "1/2 Day Twilight",
+            "anglers": 8,
+            "fishCounts": [
+              {
+                "species": "Spiny Lobster",
+                "count": 23
+              },
+              {
+                "species": "Rock Crab",
+                "count": 2
+              }
+            ]
+          },
+          {
+            "date": "2026-12-06",
+            "boat": "Malihini",
+            "tripType": "3/4 Day",
+            "anglers": 21,
+            "fishCounts": [
+              {
+                "species": "Skipjack Tuna",
+                "count": 38
+              },
+              {
+                "species": "Yellowfin Tuna",
+                "count": 6
+              }
+            ]
+          },
+          {
+            "date": "2026-12-06",
+            "boat": "Producer",
+            "tripType": "Overnight",
+            "anglers": 17,
+            "fishCounts": [
+              {
+                "species": "Yellowfin Tuna",
+                "count": 50
+              },
+              {
+                "species": "Skipjack Tuna",
+                "count": 50
+              },
+              {
+                "species": "Pilot Fish",
+                "count": 12
+              }
+            ]
+          }
+        ],
+        "dockTotals": null
+      }
+    }
+  ]
+}
