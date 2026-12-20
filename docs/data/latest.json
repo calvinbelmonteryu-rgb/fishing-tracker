@@ -1,65 +1,113 @@
 {
-  "fetchedAt": "2026-12-19T19:47:43.911Z",
+  "fetchedAt": "2026-12-20T19:16:49.205Z",
   "landings": [
     {
       "name": "Seaforth Sportfishing",
       "website": "https://www.seaforthlanding.com",
       "data": {
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "entries": [
           {
-            "date": "2026-12-18",
+            "date": "2026-12-19",
             "boat": "New Seaforth",
-            "tripType": "1/2 Day PM",
-            "anglers": 9,
+            "tripType": "1/2 Day AM",
+            "anglers": 34,
             "fishCounts": [
               {
                 "species": "Calico Bass",
-                "count": 45
+                "count": 50
               },
               {
-                "species": "Whitefish",
+                "species": "Sand Bass",
+                "count": 4
+              },
+              {
+                "species": "Bonito",
                 "count": 3
               },
               {
                 "species": "Sheephead",
+                "count": 2
+              },
+              {
+                "species": "Barracuda",
+                "count": 1
+              },
+              {
+                "species": "Whitefish",
+                "count": 1
+              },
+              {
+                "species": "Yellowtail",
                 "count": 1
               }
             ]
           },
           {
-            "date": "2026-12-18",
-            "boat": "Sea Watch",
-            "tripType": "3/4 Day",
-            "anglers": 35,
+            "date": "2026-12-19",
+            "boat": "New Seaforth",
+            "tripType": "1/2 Day PM",
+            "anglers": 32,
             "fishCounts": [
               {
-                "species": "Yellowfin Tuna",
-                "count": 5
+                "species": "Calico Bass",
+                "count": 30
               },
               {
-                "species": "Skipjack Tuna",
-                "count": 4
+                "species": "Sand Bass",
+                "count": 9
+              },
+              {
+                "species": "Barracuda",
+                "count": 8
+              },
+              {
+                "species": "Bonito",
+                "count": 7
+              },
+              {
+                "species": "Sculpin",
+                "count": 2
+              },
+              {
+                "species": "White Seabass",
+                "count": 1
+              },
+              {
+                "species": "Whitefish",
+                "count": 1
               }
             ]
           },
           {
-            "date": "2026-12-18",
+            "date": "2026-12-19",
+            "boat": "Sea Watch",
+            "tripType": "3/4 Day",
+            "anglers": 36,
+            "fishCounts": [
+              {
+                "species": "Yellowfin Tuna",
+                "count": 37
+              },
+              {
+                "species": "Skipjack Tuna",
+                "count": 2
+              }
+            ]
+          },
+          {
+            "date": "2026-12-19",
             "boat": "San Diego",
             "tripType": "Full Day Offshore",
             "anglers": 36,
             "fishCounts": [
               {
-                "species": "Yellowfin Tuna",
-                "count": 164
-              },
-              {
                 "species": "Skipjack Tuna",
-                "count": 160
+                "count": 95
               },
               {
-                "species": "Dorado",
-                "count": 1
+                "species": "Yellowfin Tuna",
+                "count": 55
               }
             ]
           }
@@ -67,27 +115,47 @@
         "extraEntries": [],
         "dockTotals": [
           {
-            "species": "Yellowfin Tuna",
-            "count": 169
+            "species": "Skipjack Tuna",
+            "count": 97
           },
           {
-            "species": "Skipjack Tuna",
-            "count": 164
+            "species": "Yellowfin Tuna",
+            "count": 92
           },
           {
             "species": "Calico Bass",
-            "count": 45
+            "count": 80
           },
           {
-            "species": "Whitefish",
-            "count": 3
+            "species": "Sand Bass",
+            "count": 13
+          },
+          {
+            "species": "Bonito",
+            "count": 10
+          },
+          {
+            "species": "Barracuda",
+            "count": 9
           },
           {
             "species": "Sheephead",
+            "count": 2
+          },
+          {
+            "species": "Whitefish",
+            "count": 2
+          },
+          {
+            "species": "Sculpin",
+            "count": 2
+          },
+          {
+            "species": "Yellowtail",
             "count": 1
           },
           {
-            "species": "Dorado",
+            "species": "White Seabass",
             "count": 1
           }
         ]
@@ -97,10 +165,177 @@
       "name": "Point Loma Sportfishing",
       "website": "https://www.pointlomasportfishing.com",
       "data": {
-        "date": "2026-12-16",
+        "date": "2026-12-19",
         "entries": [],
         "extraEntries": [],
         "dockTotals": null
+      }
+    },
+    {
+      "name": "H&M Landing",
+      "website": "https://www.hmlanding.com",
+      "data": {
+        "date": "2026-12-20",
+        "entries": [
+          {
+            "date": "2026-12-20",
+            "boat": "Excalibur",
+            "tripType": "Lobster",
+            "anglers": 10,
+            "fishCounts": [
+              {
+                "species": "Rock Crab",
+                "count": 15
+              },
+              {
+                "species": "Spiny Lobster",
+                "count": 12
+              }
+            ]
+          }
+        ],
+        "dockTotals": [
+          {
+            "species": "Yellowfin Tuna",
+            "count": 374
+          },
+          {
+            "species": "Skipjack Tuna",
+            "count": 91
+          },
+          {
+            "species": "Spiny Lobster",
+            "count": 16
+          },
+          {
+            "species": "Sand Bass",
+            "count": 12
+          },
+          {
+            "species": "Rock Crab",
+            "count": 10
+          },
+          {
+            "species": "Calico Bass",
+            "count": 7
+          },
+          {
+            "species": "Whitefish",
+            "count": 5
+          },
+          {
+            "species": "Dorado",
+            "count": 2
+          },
+          {
+            "species": "White Seabass",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Fisherman's Landing",
+      "website": "https://www.fishermanslanding.com",
+      "data": {
+        "date": "2026-12-20",
+        "entries": [
+          {
+            "date": "2026-12-20",
+            "boat": "Constitution",
+            "tripType": "1.5 Day",
+            "anglers": 21,
+            "fishCounts": [
+              {
+                "species": "Bluefin Tuna",
+                "count": 8
+              },
+              {
+                "species": "Dorado",
+                "count": 2
+              },
+              {
+                "species": "Yellowtail",
+                "count": 2
+              },
+              {
+                "species": "Yellowfin Tuna",
+                "count": 1
+              }
+            ]
+          },
+          {
+            "date": "2026-12-20",
+            "boat": "Dolphin",
+            "tripType": "1/2 Day AM",
+            "anglers": 53,
+            "fishCounts": [
+              {
+                "species": "Calico Bass",
+                "count": 32
+              },
+              {
+                "species": "Yellowtail",
+                "count": 7
+              },
+              {
+                "species": "White Seabass",
+                "count": 4
+              },
+              {
+                "species": "Sand Bass",
+                "count": 4
+              },
+              {
+                "species": "Barracuda",
+                "count": 2
+              },
+              {
+                "species": "Halibut",
+                "count": 1
+              }
+            ]
+          }
+        ],
+        "extraEntries": [],
+        "dockTotals": [
+          {
+            "species": "Calico Bass",
+            "count": 32
+          },
+          {
+            "species": "Yellowtail",
+            "count": 9
+          },
+          {
+            "species": "Bluefin Tuna",
+            "count": 8
+          },
+          {
+            "species": "White Seabass",
+            "count": 4
+          },
+          {
+            "species": "Sand Bass",
+            "count": 4
+          },
+          {
+            "species": "Dorado",
+            "count": 2
+          },
+          {
+            "species": "Barracuda",
+            "count": 2
+          },
+          {
+            "species": "Yellowfin Tuna",
+            "count": 1
+          },
+          {
+            "species": "Halibut",
+            "count": 1
+          }
+        ]
       }
     },
     {
@@ -124,99 +359,76 @@
                 "count": 10
               }
             ]
-          }
-        ],
-        "dockTotals": [
-          {
-            "species": "Yellowfin Tuna",
-            "count": 168
           },
           {
-            "species": "Skipjack Tuna",
-            "count": 53
-          },
-          {
-            "species": "Dorado",
-            "count": 2
-          }
-        ]
-      }
-    },
-    {
-      "name": "Fisherman's Landing",
-      "website": "https://www.fishermanslanding.com",
-      "data": {
-        "date": "2026-12-18",
-        "entries": [
-          {
-            "date": "2026-12-18",
-            "boat": "Dolphin",
-            "tripType": "3/4 Day",
-            "anglers": 42,
+            "date": "2026-12-19",
+            "boat": "Premier",
+            "tripType": "1/2 Day AM",
+            "anglers": 17,
             "fishCounts": [
               {
-                "species": "Yellowfin Tuna",
-                "count": 107
+                "species": "Sand Bass",
+                "count": 12
               },
               {
-                "species": "Skipjack Tuna",
-                "count": 34
-              }
-            ]
-          }
-        ],
-        "extraEntries": [],
-        "dockTotals": [
-          {
-            "species": "Yellowfin Tuna",
-            "count": 107
-          },
-          {
-            "species": "Skipjack Tuna",
-            "count": 34
-          }
-        ]
-      }
-    },
-    {
-      "name": "H&M Landing",
-      "website": "https://www.hmlanding.com",
-      "data": {
-        "date": "2026-12-18",
-        "entries": [
-          {
-            "date": "2026-12-18",
-            "boat": "Electra",
-            "tripType": "Full Day",
-            "anglers": 24,
-            "fishCounts": [
-              {
-                "species": "Skipjack Tuna",
-                "count": 15
+                "species": "Calico Bass",
+                "count": 7
               },
               {
-                "species": "Yellowfin Tuna",
-                "count": 10
+                "species": "Whitefish",
+                "count": 5
               },
               {
-                "species": "Dorado",
+                "species": "White Seabass",
                 "count": 1
               }
             ]
           },
           {
-            "date": "2026-12-18",
-            "boat": "Malihini",
-            "tripType": "Full Day",
-            "anglers": 25,
+            "date": "2026-12-19",
+            "boat": "Electra",
+            "tripType": "Full Day Offshore",
+            "anglers": 30,
             "fishCounts": [
               {
                 "species": "Yellowfin Tuna",
-                "count": 51
+                "count": 82
               },
               {
                 "species": "Skipjack Tuna",
-                "count": 4
+                "count": 6
+              }
+            ]
+          },
+          {
+            "date": "2026-12-19",
+            "boat": "Malihini",
+            "tripType": "Full Day Offshore",
+            "anglers": 26,
+            "fishCounts": [
+              {
+                "species": "Yellowfin Tuna",
+                "count": 63
+              },
+              {
+                "species": "Skipjack Tuna",
+                "count": 6
+              }
+            ]
+          },
+          {
+            "date": "2026-12-19",
+            "boat": "Sea Adventure 80",
+            "tripType": "Full Day Offshore",
+            "anglers": 30,
+            "fishCounts": [
+              {
+                "species": "Yellowfin Tuna",
+                "count": 150
+              },
+              {
+                "species": "Skipjack Tuna",
+                "count": 25
               },
               {
                 "species": "Dorado",
