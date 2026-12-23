@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T21:25:30.163Z",
+  "fetchedAt": "2026-12-23T20:37:56.436Z",
   "landings": [
     {
       "name": "Seaforth Sportfishing",
@@ -139,25 +139,26 @@
       "name": "H&M Landing",
       "website": "https://www.hmlanding.com",
       "data": {
-        "date": "2026-12-21",
+        "date": "2026-12-23",
         "entries": [
           {
-            "date": "2026-12-21",
-            "boat": "Excalibur",
-            "tripType": "1/2 Day Twilight",
-            "anglers": 10,
+            "date": "2026-12-23",
+            "boat": "Premier",
+            "tripType": "1/2 Day AM",
+            "anglers": 33,
             "fishCounts": [
               {
-                "species": "Spiny Lobster",
-                "count": 14
+                "species": "Rockfish",
+                "count": 86
               },
               {
-                "species": "Rock Crab",
-                "count": 11
+                "species": "Sculpin",
+                "count": 1
               }
             ]
           }
         ],
+        "extraEntries": [],
         "dockTotals": [
           {
             "species": "Spiny Lobster",
@@ -312,104 +313,6 @@
             "count": 1
           }
         ]
-      }
-    },
-    {
-      "name": "H&M Landing",
-      "website": "https://www.hmlanding.com",
-      "data": {
-        "date": "2026-12-20",
-        "entries": [
-          {
-            "date": "2026-12-20",
-            "boat": "Malihini",
-            "tripType": "Full Day",
-            "anglers": 24,
-            "fishCounts": [
-              {
-                "species": "Yellowfin Tuna",
-                "count": 60
-              },
-              {
-                "species": "Skipjack Tuna",
-                "count": 2
-              }
-            ]
-          },
-          {
-            "date": "2026-12-20",
-            "boat": "Producer",
-            "tripType": "Full Day",
-            "anglers": 30,
-            "fishCounts": [
-              {
-                "species": "Yellowfin Tuna",
-                "count": 62
-              }
-            ]
-          },
-          {
-            "date": "2026-12-20",
-            "boat": "Electra",
-            "tripType": "Full Day Offshore",
-            "anglers": 30,
-            "fishCounts": [
-              {
-                "species": "Yellowfin Tuna",
-                "count": 76
-              }
-            ]
-          },
-          {
-            "date": "2026-12-20",
-            "boat": "Excalibur",
-            "tripType": "Lobster",
-            "anglers": 10,
-            "fishCounts": [
-              {
-                "species": "Rock Crab",
-                "count": 15
-              },
-              {
-                "species": "Spiny Lobster",
-                "count": 12
-              }
-            ]
-          },
-          {
-            "date": "2026-12-20",
-            "boat": "Ocean Odyssey",
-            "tripType": "1.5 Day",
-            "anglers": 20,
-            "fishCounts": [
-              {
-                "species": "Skipjack Tuna",
-                "count": 36
-              },
-              {
-                "species": "Yellowfin Tuna",
-                "count": 35
-              },
-              {
-                "species": "Pilot Fish",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "date": "2026-12-20",
-            "boat": "Sea Adventure 80",
-            "tripType": "Full Day Offshore",
-            "anglers": 30,
-            "fishCounts": [
-              {
-                "species": "Yellowfin Tuna",
-                "count": 160
-              }
-            ]
-          }
-        ],
-        "dockTotals": null
       }
     }
   ]
