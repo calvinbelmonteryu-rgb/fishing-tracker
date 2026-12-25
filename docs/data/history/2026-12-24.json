@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T21:15:40.151Z",
+  "fetchedAt": "2026-12-25T20:30:48.931Z",
   "landings": [
     {
       "name": "Seaforth Sportfishing",
@@ -85,31 +85,11 @@
         "dockTotals": [
           {
             "species": "Yellowfin Tuna",
-            "count": 201
+            "count": 57
           },
           {
-            "species": "Rockfish",
-            "count": 147
-          },
-          {
-            "species": "Skipjack Tuna",
-            "count": 10
-          },
-          {
-            "species": "Sand Bass",
-            "count": 6
-          },
-          {
-            "species": "Bonito",
-            "count": 4
-          },
-          {
-            "species": "Sculpin",
-            "count": 1
-          },
-          {
-            "species": "White Seabass",
-            "count": 1
+            "species": "Spiny Lobster",
+            "count": 22
           }
         ]
       }
@@ -118,17 +98,17 @@
       "name": "Fisherman's Landing",
       "website": "https://www.fishermanslanding.com",
       "data": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "entries": [
           {
-            "date": "2026-12-23",
+            "date": "2026-12-24",
             "boat": "Dolphin",
             "tripType": "3/4 Day",
-            "anglers": 42,
+            "anglers": 45,
             "fishCounts": [
               {
                 "species": "Yellowfin Tuna",
-                "count": 21
+                "count": 57
               }
             ]
           }
@@ -137,7 +117,7 @@
         "dockTotals": [
           {
             "species": "Yellowfin Tuna",
-            "count": 21
+            "count": 57
           }
         ]
       }
