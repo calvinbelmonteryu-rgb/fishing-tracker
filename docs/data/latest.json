@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T22:11:48.510Z",
+  "fetchedAt": "2026-12-30T23:46:44.231Z",
   "landings": [
     {
       "name": "Seaforth Sportfishing",
@@ -15,7 +15,7 @@
       "name": "Point Loma Sportfishing",
       "website": "https://www.pointlomasportfishing.com",
       "data": {
-        "date": "2026-12-28",
+        "date": null,
         "entries": [],
         "extraEntries": [],
         "dockTotals": null
